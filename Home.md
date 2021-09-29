@@ -1,12 +1,7 @@
 
-
-<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">
-<TITLE>Bookmarks</TITLE>
 <H1>Menu segnalibri</H1>
 
 <DL><p>
-    <DT><H3 ADD_DATE="1570048369" LAST_MODIFIED="1570048369">Mozilla Firefox</H3>
-    <DT><H3 ADD_DATE="1570048367" LAST_MODIFIED="1632563896" UNFILED_BOOKMARKS_FOLDER="true">Altri segnalibri</H3>
     <DL><p>
                 <DT><H3 ADD_DATE="1632561542" LAST_MODIFIED="1632563896">JavaFX</H3>
         <DL><p>
