@@ -32,3 +32,5 @@
 https://docs.oracle.com/en/java/javase/17/docs/api/index.html
 
 https://docs.oracle.com/javafx/2/api/javafx/scene/Node.html#snapshot%28javafx.scene.SnapshotParameters,%20javafx.scene.image.WritableImage%29
+
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwj04-Dt9vf3AhXU0YUKHVPqAJMQFnoECAMQAw&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DsaLcT5UE-JM&usg=AOvVaw2GFLAbnUaKyVe6l4jx8dbC
