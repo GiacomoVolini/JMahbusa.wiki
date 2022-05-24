@@ -30,3 +30,5 @@
 
 
 https://docs.oracle.com/en/java/javase/17/docs/api/index.html
+
+https://docs.oracle.com/javafx/2/api/javafx/scene/Node.html#snapshot%28javafx.scene.SnapshotParameters,%20javafx.scene.image.WritableImage%29
