@@ -38,3 +38,10 @@ https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ve
 https://www.pascal-man.com/navigation/faq-java-browser/java-concurrent/Effective_Java.pdf
 
 https://plugins.jetbrains.com/plugin/4509-statistic
+
+
+COLORI
+
+Background più chiaro :  #e1a751
+Via di mezzo : #bc8c44
+Scuro : #43300a
